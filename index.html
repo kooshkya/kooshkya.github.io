@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amirmohammad Kooshky · Computer Systems</title>
+<meta name="description" content="Amirmohammad Kooshky, computer science master's student at Saarland University interested in operating systems, networks, and systems for AI.">
+<style>
+* { box-sizing: border-box }
+:root { --ink:#14233b; --blue:#174fcc; --line:#d5dfea }
+body { margin:auto; width:min(92%,960px); background:#fafbfd; color:var(--ink); font:17px/1.65 system-ui,sans-serif }
+header,nav,footer,.hero { display:flex; align-items:center; justify-content:space-between }
+header { padding:24px 0; border-bottom:1px solid var(--line) }
+nav { gap:clamp(14px,3vw,34px); font-size:15px }
+a { color:var(--blue); text-underline-offset:4px }
+nav a,.logo { text-decoration:none; color:inherit }
+a:hover { text-decoration:underline; color:var(--blue) }
+.logo { font:bold 24px Georgia,serif; letter-spacing:-1px }
+.logo span,nav a:last-child { color:var(--blue) }
+.hero { padding:70px 0; gap:4% }
+.hero div { max-width:620px }
+svg { width:29%; flex:none }
+h1,h2,h3,p { margin:0 }
+h1,h2 { font-family:Georgia,serif; font-weight:normal; line-height:1.1; letter-spacing:-.04em }
+h1 { font-size:clamp(42px,5.25vw,64px); margin:0 0 24px }
+h2 { font-size:32px }
+h3 { font-size:18px; letter-spacing:-.02em; margin-bottom:5px }
+p { color:#40516a }
+.hero p { font-size:18px; max-width:54ch }
+section { border-top:1px solid var(--line); padding:36px 0 44px; display:grid; grid-template-columns:26% 1fr }
+article + article { border-top:1px solid var(--line); margin-top:23px; padding-top:23px }
+footer { border-top:1px solid var(--line); padding:22px 0 42px; font-size:14px }
+@media(max-width:740px) {
+  body { width:88%; font-size:16px }
+  section { display:block }
+  h2 { margin-bottom:24px }
+  .hero { display:block; padding:36px 0 }
+  svg { width:130px; margin:0 auto 20px; display:block }
+  h1 { font-size:clamp(30px,9vw,50px) }
+  .hero p { font-size:16px }
+  nav { font-size:14px }
+}
+@media(min-width:741px) { svg { order:1 } }
+</style>
+</head>
+<body id="top">
+<header>
+  <a class="logo" href="#top" aria-label="Home">AK<span>.</span></a>
+  <nav>
+    <a href="#research">Research</a>
+    <a href="#education">Education</a>
+    <a href="https://github.com/kooshkya">GitHub</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <!-- Isometric layers, drawn inline so the page works offline. -->
+    <svg viewBox="0 0 280 250" aria-hidden="true" fill="none" stroke="#174fcc" stroke-width="1.5" stroke-linejoin="round">
+      <defs>
+        <g id="layer">
+          <path fill="#adc9fe" d="M12 67l128 63 128-63v12l-128 63L12 79Z"/>
+          <path fill="#3264d8" d="M140 130l128-63v12l-128 63Z"/>
+          <path fill="#edf4ff" d="M12 67L140 4l128 63-128 63Z"/>
+          <path stroke="#87acf4" stroke-width="1" d="M44 51.25l128 63M76 35.5l128 63M108 19.75l128 63M44 82.75l128-63M76 98.5l128-63M108 114.25l128-63"/>
+        </g>
+      </defs>
+      <use href="#layer" y="100"/>
+      <use href="#layer" y="50"/>
+      <use href="#layer"/>
+      <path fill="#215be0" d="M76 67l64-31.5L204 67l-64 31.5Z"/>
+      <path stroke="white" d="M108 51.25l64 31.5M108 82.75l64-31.5"/>
+      <path stroke-dasharray="3 4" d="M12 79v38m0 12v38M268 79v38m0 12v38M140 142v38m0 12v38"/>
+    </svg>
+    <div>
+      <h1>Amirmohammad Kooshky</h1>
+      <p>I'm a master's student in Computer Science at <a href="https://www.uni-saarland.de/en/home.html">Saarland University</a>. I'm interested in operating systems, networks, and systems for AI. My research explores how to share CPU time across applications while keeping response times predictable.</p>
+    </div>
+  </div>
+  <section id="research">
+    <h2>Research</h2>
+    <div>
+      <article>
+        <h3>CPU scheduling with Linux sched_ext</h3>
+        <p>I use eBPF to experiment with scheduling policies in Linux and study how the choice of which core runs a request affects tail latency.</p>
+      </article>
+      <article>
+        <h3>Vertical scaling for serverless functions</h3>
+        <p>When demand spikes, can a platform give a running function more CPU time before a new instance starts? I explored using Linux cgroups to lend spare CPU capacity to running functions and reclaim it as demand changes.</p>
+      </article>
+    </div>
+  </section>
+  <section id="education">
+    <h2>Education</h2>
+    <div>
+      <article><h3>Saarland University</h3><p>M.Sc. in Computer Science · In progress</p></article>
+      <article><h3>Sharif University of Technology</h3><p>B.Sc. in Computer Engineering</p></article>
+    </div>
+  </section>
+</main>
+<footer><a href="https://github.com/kooshkya">@kooshkya</a><a href="#top">Back to top</a></footer>
+</body>
+</html>
